@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-offwhite: #F4F2EF;
+  --color-charcoal: #242424;
+  --color-crimson: #B82035;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: #F4F2EF;
+  color: #242424;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Custom scrollbar for sleek dashboard */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #E8E5DF;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #AFA99B;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #242424;
+}
+
+/* Glass & Card subtleties */
+.saas-card {
+  background: #FFFFFF;
+  border: 1px solid #E8E5DF;
+  box-shadow: 0 4px 18px -2px rgba(36, 36, 36, 0.05);
+}
+
+.saas-card-dark {
+  background: #242424;
+  border: 1px solid #3D3D3D;
+  box-shadow: 0 8px 30px -4px rgba(0, 0, 0, 0.25);
+}
